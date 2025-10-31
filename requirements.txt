@@ -1,0 +1,9 @@
+transformers
+datasets
+torchaudio
+pydub
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
